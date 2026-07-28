@@ -1,1 +1,40 @@
-/* You can add global styles to this file, and also import other style files */
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* CSS Variables */
+:root{
+    --primary:#2563EB;
+    --background:#F8F5F0;
+    --surface:#FFFDF9;
+    --text:#1F2937;
+    --secondary:#6B7280;
+    --border:#E8DFD1;
+
+    --card-width:500px;
+    --card-radius:18px;
+    --card-padding:40px;
+}
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+    font-family:'Inter',sans-serif;
+    background:var(--background);
+    color:var(--text);
+}
+
+body{
+    overflow-x:hidden;
+}
+
+button,
+input{
+    font-family:inherit;
+}
